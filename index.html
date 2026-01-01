@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For You</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Segoe UI", sans-serif;
+}
+
+body{
+  min-height:100vh;
+  background:#000;
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+/* ===== CARD (PREMIUM) ===== */
+.card{
+  position: relative;
+  max-width: 440px;
+  padding: 60px 50px;
+  border-radius: 34px;
+  text-align: center;
+
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(24px);
+
+  border: 1px solid rgba(255,255,255,0.22);
+  box-shadow:
+    inset 0 0 40px rgba(255,255,255,0.06),
+    0 30px 90px rgba(0,0,0,0.9),
+    0 0 120px rgba(255,255,255,0.12);
+}
+
+/* soft highlight */
+.card::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:34px;
+  background: linear-gradient(
+    145deg,
+    rgba(255,255,255,0.12),
+    rgba(255,255,255,0.03),
+    rgba(255,255,255,0)
+  );
+  pointer-events:none;
+}
+
+/* ===== TEXT ===== */
+.small{
+  letter-spacing:4px;
+  font-size:0.8rem;
+  text-transform:uppercase;
+  color:#aaa;
+  margin-bottom:14px;
+}
+
+h1{
+  font-size:2.2rem;
+  margin-bottom:22px;
+}
+
+p{
+  font-size:1.05rem;
+  line-height:1.7;
+  margin-bottom:16px;
+  color:#eee;
+}
+
+.signature{
+  margin-top:22px;
+  font-size:0.95rem;
+  color:#bbb;
+}
+
+@media(max-width:480px){
+  .card{ padding:45px 30px; }
+  h1{ font-size:1.9rem; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <div class="small">For Maniya Kanjwani</div>
+
+  <h1>Happy New Year ✨</h1>
+
+  <p>
+    You have a calm presence,<br>
+    and a voice that naturally brings comfort.
+  </p>
+
+  <p>
+    I admire how strongly you believe in God,<br>
+    and how quietly that faith guides you.
+  </p>
+
+  <p>
+    May this year bring peace,<br>
+    clarity, and blessings your heart deserves.
+  </p>
+
+  <div class="signature">
+    Warm regards,<br>
+    <strong>Krishna</strong>
+  </div>
+</div>
+
+</body>
+</html>
